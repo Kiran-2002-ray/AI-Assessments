@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "iwOEei4O0ac=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kiran.walia\\Desktop\\Assessments\\Assignment3_WebAutomation\\PlaywrightLoginDemo\\PlaywrightLoginDemo\\PlaywrightLoginDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\microsoft.playwright\\1.55.0\\microsoft.playwright.1.55.0.nupkg.sha512",
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\system.text.encodings.web\\6.0.0\\system.text.encodings.web.6.0.0.nupkg.sha512",
+    "C:\\Users\\kiran.walia\\.nuget\\packages\\system.text.json\\6.0.10\\system.text.json.6.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,22 @@
+{
+  "total": 2,
+  "passed": 1,
+  "failed": 1,
+  "mismatches": [],
+  "results": [
+    {
+      "expected": "PASS",
+      "got": "PASS",
+      "used_ai": true,
+      "screenshot": "screenshots/PASS_20250909_120716.png",
+      "time": "2025-09-09T12:07:17.912315"
+    },
+    {
+      "expected": "FAIL",
+      "got": "FAIL",
+      "used_ai": true,
+      "screenshot": "screenshots/FAIL_20250909_120720.png",
+      "time": "2025-09-09T12:07:21.825324"
+    }
+  ]
+}
